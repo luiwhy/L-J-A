@@ -11,3 +11,61 @@ body {
     color: #333;
     padding: 30px;
 }
+
+/* Contenedor principal */
+.curriculum {
+    max-width: 850px;
+    margin: auto;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Encabezado */
+header {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+/* Secciones del curriculum */
+section {
+    padding: 20px 30px;
+    border-bottom: 1px solid #ddd;
+}
+
+section h2 {
+    color: #17365d;
+    margin-bottom: 12px;
+    border-left: 4px solid #3498db;
+    padding-left: 10px;
+}
+
+section p {
+    line-height: 1.7;
+    margin-bottom: 8px;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+/* Pie de pagina */
+footer {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
