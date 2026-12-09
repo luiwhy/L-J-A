@@ -61,3 +61,24 @@ body {
   padding-bottom: 4px;
   border-bottom: 1px solid var(--borde);
 }
+.cv-habilidades {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cv-habilidades li {
+  background-color: #e0f2fe;
+  color: var(--acento);
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.cv-habilidades li:hover {
+  background-color: var(--acento);
+  color: #ffffff;
+}
