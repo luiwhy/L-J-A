@@ -88,3 +88,12 @@ footer {
         padding: 18px;
     }
 }
+
+/* Efecto visual para las secciones */
+section {
+    transition: background-color 0.3s;
+}
+
+section:hover {
+    background-color: #f4f8fc;
+}
