@@ -100,3 +100,18 @@ body {
   font-size: 0.95rem;
   color: #334155;
 }
+.cv-encabezado {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.cv-foto {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  border: 3px solid #ffffff;
+  flex-shrink: 0;
+}
