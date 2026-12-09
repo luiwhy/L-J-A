@@ -69,3 +69,22 @@ footer {
     text-align: center;
     padding: 18px;
 }
+
+/* Diseño adaptable */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    header {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    section {
+        padding: 18px;
+    }
+}
