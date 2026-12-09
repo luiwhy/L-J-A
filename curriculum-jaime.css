@@ -82,3 +82,17 @@ body {
   background-color: var(--acento);
   color: #ffffff;
 }
+@media (max-width: 600px) {
+  body {
+    padding: 12px;
+  }
+
+  .cv-encabezado,
+  .cv-bloque {
+    padding: 16px;
+  }
+
+  .cv-encabezado h1 {
+    font-size: 1.5rem;
+  }
+}
