@@ -22,7 +22,7 @@ body {
 
 header {
     text-align: center;
-    border-bottom: 3px solid #2563eb;
+    border-bottom: 3px solid #0f172a;
     padding-bottom: 20px;
     margin-bottom: 25px;
 }
@@ -34,7 +34,7 @@ header h1 {
 
 .puesto {
     font-size: 1.1rem;
-    color: #2563eb;
+    color: #0f172a;
     font-weight: bold;
     margin: 5px 0;
 }
@@ -50,7 +50,7 @@ header h1 {
 
 .seccion h2 {
     font-size: 1.3rem;
-    color: #2563eb;
+    color: #0f172a;
     border-bottom: 1px solid #cbd5e1;
     padding-bottom: 5px;
     margin-bottom: 12px;
@@ -81,7 +81,7 @@ header h1 {
 
 .habilidades li {
     background-color: #dbeafe;
-    color: #1e40af;
+    color: #0f172a;
     padding: 6px 14px;
     border-radius: 20px;
     font-size: 0.9rem;
