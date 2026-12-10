@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #e2e8f0;
+    padding: 30px 15px;
+    color: #1e293b;
+}
+
+.cv-contenedor {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    text-align: center;
+    border-bottom: 3px solid #0f172a;
+    padding-bottom: 20px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    color: #0f172a;
+}
+
+.puesto {
+    font-size: 1.1rem;
+    color: #0f172a;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.contacto {
+    font-size: 0.9rem;
+    color: #64748b;
+}
+
+.seccion {
+    margin-bottom: 25px;
+}
+
+.seccion h2 {
+    font-size: 1.3rem;
+    color: #0f172a;
+    border-bottom: 1px solid #cbd5e1;
+    padding-bottom: 5px;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.item {
+    margin-bottom: 15px;
+}
+
+.item h3 {
+    font-size: 1.05rem;
+    color: #0f172a;
+}
+
+.fecha {
+    font-size: 0.85rem;
+    color: #64748b;
+    font-style: italic;
+}
+
+.habilidades {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.habilidades li {
+    background-color: #e2e8f0;
+    color: #0f172a;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
